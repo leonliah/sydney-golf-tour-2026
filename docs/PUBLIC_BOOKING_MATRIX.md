@@ -14,7 +14,7 @@
 - [ ] **2. Stonecutters Ridge GC** (`(02) 9627 1816` | `golf@srgc.net.au` | 14d social / Mon `09:30` / 5d comp) — **[Book a Tee Time](https://www.stonecuttersgc.com.au/play/book-a-tee-time/)** | Day: `___`
 - [ ] **3. The Coast GC** (`(02) 9311 7422` | 7d strict, **Non-AMEX**) — **[Official Site / Public Bookings](https://www.coastgolf.com.au/)** | Day: `___`
 - [ ] **4. St. Michael's GC** (`(02) 9326 8000` | 8d @ `16:00 AEDT` sharp) — **[MiClub Tee Sheets](https://stmichaelsgolf.miclub.com.au/guests/bookings/ViewAllTeeSheets.2wm)** | Day: `___`
-- [ ] **5. Twin Creeks G&CC** (`(02) 9670 8888` | 14d @ `05:00 AM` / check 16d) — **[Public Bookings](https://www.twincreeksgolf.com.au/public-bookings/)** · [MiClub](https://portal.miclub.com.au/courses/public/teetimes?clubcode=twincreeks) | Day: `___`
+- [ ] **5. Twin Creeks G&CC** (`(02) 9670 8888` | 14d @ `05:00 AM` / check 16d) — **[Direct Public Calendar](https://www.twincreeksgolf.com.au/guests/bookings/ViewPublicCalendar.msp?booking_resource_id=3000000)** · [Public Bookings](https://www.twincreeksgolf.com.au/public-bookings/) | Day: `___`
 - [ ] **6. Kooindah Waters GC** (`(02) 4351 0700` | 14d; ⚠️ Wed Ladies Comp) — **[Public Bookings](https://kooindahwatersgolf.com.au/public-bookings/)** · [MiClub Login](https://kooindahwatersgolf.com.au/cms/golf-bookings/) | Day: `___`
 - [ ] **7. Wakehurst GC** (`(02) 9948 6126` | MiClub; call for 2 carts; ⚠️ Wed/Thu AM 9h only) — **[Online Tee Times](https://www.wakehurstgolf.com.au/cms/golf-course-bookings/)** | Day: `___`
 - [ ] **8. Eastlake GC** (`(02) 9663 1374 ext. 1` | MiClub; ⚠️ Sun/Wed comp; Thu AM open) — **[Official Site / MiClub](https://www.eastlakegolfclub.com.au/)** | Day: `___`
