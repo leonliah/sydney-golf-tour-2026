@@ -35,6 +35,6 @@
 ---
 
 ## 3. Budget Summary & Active Automation
-- **Paid (`🟢` 5/7):** **`$6,510.38 AUD`** (Long Reef `$580` + Riverside Oaks `$520` green + Magenta Shores `$920` + NSW GC `$4,110.38` + Mona Vale `$380` green) | **Remaining 2 Rounds (Days 5, 6) + Day 2 & Day 7 Carts (incl. Intl Buffer):** **`$1,200–$1,500 AUD`** | **Total:** **`$7,710–$8,010 AUD`** (`$1,928–$2,003/pp`, `~₩6.94M–₩7.21M`, `-$1,750–$2,050` saved vs baseline).
+- **Paid (`🟢` 5/7):** **`$6,510.38 AUD`** (Long Reef `$580` + Riverside Oaks `$520` green + Magenta Shores `$920` + NSW GC `$4,110.38` + Mona Vale `$380` green) | **Remaining 2 Rounds (Days 5, 6) + Day 2 & Day 7 Carts:** **`$1,000–$1,500 AUD`** *(Intl Buffer: **`$3,000–$3,500 AUD`**)* | **Total:** **`$7,510–$8,010 AUD`** *(Intl Buffer: **`$9,510–$10,010 AUD`**)*.
 - **Hermes Automation (`server01`):** `22` one-shot email reminders + `sydney-golf-reply-watcher` (`cbdfee868d77`) active.
 - **Check-In Handout:** [`CLUB_CHECKIN_SHEET.html`](CLUB_CHECKIN_SHEET.html) | **Dining Playbook:** [`marriott_dining_playbook.md`](marriott_dining_playbook.md)

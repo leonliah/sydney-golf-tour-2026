@@ -54,9 +54,10 @@
 | **Confirmed & Paid (Magenta Shores — Day 3)** | **$920.00** | ~828,000 KRW | $230.00 | ~207,000 KRW |
 | **Confirmed & Paid (NSW Golf Club — Day 4)** | **$4,110.38** | ~3,699,000 KRW | $1,027.60 | ~925,000 KRW |
 | **Confirmed & Paid (Mona Vale GC — Day 7 Green Fees)** | **$380.00** | ~342,000 KRW | $95.00 | ~85,500 KRW |
-| **Remaining 2 Rounds (Days 5, 6) + Day 2 & Day 7 Carts *(incl. Intl Buffer)*** | **$1,200–$1,500** | ~1,080,000–1,350,000 KRW | $300–$375 | ~270,000–337,500 KRW |
-| **Total 7-Round Green Fee & Cart Budget ($6,510.38 Paid + $1,200–$1,500 Remaining)** | **`$7,710–$8,010 AUD`** | **`~6,939,000–7,209,000 KRW`** | **`$1,928–$2,003 AUD`** | **`~1,735,000–1,802,000 KRW`** |
-| **Net Direct Savings vs Initial Baseline ($9,760.38)** | **`-$1,750 to -$2,050 AUD`** | **`~-1,575,000 to -1,845,000 KRW`** | **`-$438 to -$513 AUD`** | **`~-394,000 to -461,000 KRW`** |
+| **Remaining 2 Rounds (Days 5, 6) + Day 2 & Day 7 Carts *(Base)*** | **$1,000–$1,500** | ~900,000–1,350,000 KRW | $250–$375 | ~225,000–337,500 KRW |
+| **Remaining 2 Rounds + Carts *(With Intl Rate Buffer)*** | **$3,000–$3,500** | ~2,700,000–3,150,000 KRW | $750–$875 | ~675,000–787,500 KRW |
+| **Total 7-Round Base Budget ($6,510.38 Paid + $1,000–$1,500 Remaining)** | **`$7,510–$8,010 AUD`** | **`~6,759,000–7,209,000 KRW`** | **`$1,878–$2,003 AUD`** | **`~1,690,000–1,802,000 KRW`** |
+| **Total 7-Round Budget (With Intl Rate Buffer: +$3,000–$3,500)** | **`$9,510–$10,010 AUD`** | **`~8,559,000–9,009,000 KRW`** | **`$2,378–$2,503 AUD`** | **`~2,140,000–2,252,000 KRW`** |
 
 ---
 

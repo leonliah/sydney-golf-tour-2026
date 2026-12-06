@@ -40,9 +40,10 @@
 | Category | Total (AUD) | Approx. KRW (@900) | Per Golfer (AUD) |
 | :--- | :---: | :---: | :---: |
 | Confirmed & Paid (Long Reef + Riverside Oaks green + Magenta Shores + NSW GC + Mona Vale green) | `$6,510.38` | ~5,859,000 KRW | `$1,627.60` |
-| Remaining 2 Rounds (Days 5, 6) + Day 2 & Day 7 Carts *(incl. Intl Rate Buffer)* | `$1,200–$1,500` | ~1,080,000–1,350,000 KRW | `$300–$375` |
-| **Total 7-Round Green Fee & Cart Budget** | **`$7,710–$8,010`** | **`~6,939,000–7,209,000 KRW`** | **`$1,928–$2,003`** |
-| Net Direct Savings vs Initial Baseline (`$9,760.38`) | `-$1,750 to -$2,050` | ~-1,575,000 to -1,845,000 KRW | `-$438 to -$513` |
+| Remaining 2 Rounds (Days 5, 6) + Day 2 & Day 7 Carts *(Base)* | `$1,000–$1,500` | ~900,000–1,350,000 KRW | `$250–$375` |
+| Remaining 2 Rounds + Carts *(With Intl Rate Buffer)* | `$3,000–$3,500` | ~2,700,000–3,150,000 KRW | `$750–$875` |
+| **Total 7-Round Base Budget** | **`$7,510–$8,010`** | **`~6,759,000–7,209,000 KRW`** | **`$1,878–$2,003`** |
+| **Total 7-Round Budget (With Intl Rate Buffer)** | **`$9,510–$10,010`** | **`~8,559,000–9,009,000 KRW`** | **`$2,378–$2,503`** |
 
 ---
 
