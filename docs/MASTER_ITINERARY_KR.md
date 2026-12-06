@@ -38,7 +38,7 @@
 
 - **Day 1 (12/26 토):** `08:20` SYD T1 픽업 → `09:30–10:15` Kia Carnival 수령 → Collaroy/Dee Why 해변 브런치 → `13:44` **Long Reef GC** (완납 `ch_3UgW2BHtuHAdZzrE1qMoh5YF`) → `19:20` North Ryde 체크인·샤워 → **`~20:00` 저녁:** **Baulkham Hills Sports Club** (*Mike's Grill*, 김원규 회원 동반 4인 사인인, 주방 마감 `21:00`, `(02) 9639 2100` 사전예약) *(백업: **The Governor Hotel**, 주방 `21:30`)* — *가장 쉽게 접하는 호주인들 pub 음식*
 - **Day 2 (12/27 일):** `~06:45` North Ryde 출발 → `08:00` **Riverside Oaks (Gangurru)** (완납 `ch_3UjQEWD678TSAn6Q0XgBWH9X`, `$520.00`) → `~13:00` 점심·오후 휴식 → **`17:00` Wilson Parking 사전 예약 후 시티 이동** → **오페라 하우스, The Rocks 등 유명 포인트 약식 투어** → **저녁:** **Munich Brauhaus Sydney** *(The Rocks — 독일맥주 + 독일식 소세지 + 포크너클)*
-- **Day 3 (12/28 월):** `05:15` 출발 → `07:30` **Magenta Shores** → `12:30` 점심 → `15:15` North Ryde 복귀 휴식 → **`18:30` 저녁:** **Eastwood** (~10분, 한식 BBQ / 중식 / 베트남식) 또는 에어비앤비 BBQ
+- **Day 3 (12/28 월):** `05:15` 출발 → `07:30` **Magenta Shores** → `12:30` 점심 → `15:15` North Ryde 복귀 휴식 → **`18:30` 저녁:** **Eastwood** (~10분, 한인타운 한식당 또는 중국거리쪽 중국음식/베트남/태국 식당)
 - **Day 4 (12/29 화):** `09:15` 출발 → `11:09` **New South Wales GC** → 클럽하우스 샤워 → 본다이 해변 이동 (Pacific Bondi 주차) → **`17:15–19:15` 저녁:** **Bondi Icebergs Club** (*The Bergs Bistro* 아래층 발코니, 선셋 뷰, 신분증 사인인, 주방 `20:30`)
 - **Day 5 (12/30 수):** `07:00` **Stonecutters Ridge GC** (수요일 종일 소셜, North Ryde 30분) → `13:15` 귀가·휴식 → **`15:30` North Ryde Metro 탑승** → Barangaroo / Circular Quay **시드니 CBD & 오페라하우스 투어** (주차 스트레스 0) → **`17:30–19:30` 저녁:** **Pier Dining** *(Pier One Sydney Harbour)* → Metro 복귀 `~20:15`
 - **Day 6 (12/31 목, NYE):** `07:00` **The Coast GC** → **`12:30 PM` 전 철수** → North Ryde 휴식 → **김원규 자택 NYE 디너 & 카운트다운**
