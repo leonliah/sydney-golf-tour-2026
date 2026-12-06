@@ -1,16 +1,16 @@
 # ⛳ Sydney Golf 2026–2027: Verified Public Slot Booking Plan (Cascading 10-Club Pool)
 
-> **Last Verified:** `2026-11-30` (Live-verified Sun / Wed / Thu competition rules & official public booking URLs)  
+> **Last Verified:** `2026-12-06` (Live-verified Sun / Wed / Thu competition rules & official public booking URLs)  
 > **Golden Rule (Cascading Pool — No Repeat Clubs):** Lock 1 club for **Day 2** -> cross it off -> remaining clubs form **Day 5** -> cross it off -> remaining clubs form **Day 6**.  
 > **Cart Lock Protocol:** Always select/request **2 motorized carts** on the opening trigger day (holiday carts sell out faster than tee times).  
-> **Paid & Locked Rounds (4 of 7 Confirmed — Excluded from Pool):** Day 1 Sat 26 Dec = **Long Reef GC** (`13:44`, `$580.00` PAID) | Day 3 Mon 28 Dec = **Magenta Shores** (`07:30`, `$920.00` PAID) | Day 4 Tue 29 Dec = **NSW Golf Club** (`11:09`, `$4,110.38` PAID) | **Day 7 Fri 01 Jan = Mona Vale GC** (`07:01`, `$380.00` green PAID, Ref `158262-P-PNUENLXZ` — call `(02) 9999 4266` for 2 GPS carts)
+> **Paid & Locked Rounds (5 of 7 Confirmed — Excluded from Pool):** Day 1 Sat 26 Dec = **Long Reef GC** (`13:44`, `$580.00` PAID) | **Day 2 Sun 27 Dec = Riverside Oaks (Gangurru)** (`08:00`, `$520.00` PAID, Ref `ch_3UjQEWD678TSAn6Q0XgBWH9X`) | Day 3 Mon 28 Dec = **Magenta Shores** (`07:30`, `$920.00` PAID) | Day 4 Tue 29 Dec = **NSW Golf Club** (`11:09`, `$4,110.38` PAID) | **Day 7 Fri 01 Jan = Mona Vale GC** (`07:01`, `$380.00` green PAID, Ref `158262-P-PNUENLXZ` — call `(02) 9999 4266` for 2 GPS carts)
 
 ---
 
-## 1. Unified 10-Club Pool & Direct Booking Portals (Pick 3 for Days 2, 5, 6)
+## 1. Unified 10-Club Pool & Direct Booking Portals (Pick 2 for Days 5 & 6)
 
 - [x] ~~**Mona Vale GC**~~ (`(02) 9999 4266`) — [Online Social Tee Bookings](https://www.mvgc.com.au/cms/golf/online-social-tee-bookings/) | **LOCKED: Day 7 (`Fri 01 Jan @ 07:01 AM`, Ref `158262-P-PNUENLXZ`)**
-- [ ] **1. Riverside Oaks — Gangurru** (`(02) 4560 3200` | 21d online / 14d phone) — **[Direct Public Timesheet (Day 2: 27 Dec)](https://www.riversideoaks.com.au/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-27&feeGroupId=2588523)** · [Day 5: 30 Dec](https://www.riversideoaks.com.au/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-30&feeGroupId=2588523) · [Main Site](https://www.riversideoaks.com.au) | Day: `2 (Target)`
+- [x] ~~**1. Riverside Oaks — Gangurru**~~ (`(02) 4560 3200`) — [Main Site](https://www.riversideoaks.com.au) | **LOCKED: Day 2 (`Sun 27 Dec @ 08:00 AM`, `$520.00` PAID, Ref `ch_3UjQEWD678TSAn6Q0XgBWH9X`)**
 - [ ] **2. Stonecutters Ridge GC** (`(02) 9627 1816` | `golf@srgc.net.au` | 14d social / Mon `09:30` / 5d comp) — **[Book a Tee Time](https://www.stonecuttersgc.com.au/play/book-a-tee-time/)** | Day: `___`
 - [ ] **3. The Coast GC** (`(02) 9311 7422` | 7d strict, **Non-AMEX**) — **[Official Site / Public Bookings](https://www.coastgolf.com.au/)** | Day: `___`
 - [ ] **4. St. Michael's GC** (`(02) 9326 8000` | 8d @ `16:00 AEDT` sharp) — **[MiClub Tee Sheets](https://stmichaelsgolf.miclub.com.au/guests/bookings/ViewAllTeeSheets.2wm)** | Day: `___`
@@ -28,11 +28,11 @@
 *(Only **viable** bookable slots included; `❌ BLOCKED` comp days already filtered out. Skip any club once confirmed for another day!)*
 
 - [ ] **Anytime Now:** Call **Mona Vale Pro Shop `(02) 9999 4266`** (`proshop@mvgc.com.au`, Ref `158262-P-PNUENLXZ`) to reserve **2 motorized GPS carts (`$120`)** for Day 7 (`Fri 01 Jan @ 07:01 AM`).
-- [ ] **Sun 06 Dec (`00:01` / `07:00`):** **`Day 2` [STRIKE #1 — Swapped 01 Dec]** — **Riverside Oaks (Gangurru)** PM (`12:00+`) + 2 carts ([27 Dec Direct Link](https://www.riversideoaks.com.au/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-27&feeGroupId=2588523)) → **Eliminate Riverside from Days 5 & 6**.
-- [ ] **Wed 09 Dec (`00:01` / `07:00`):** `Day 5` — **Riverside Oaks (Gangurru)** *(backup only if Day 2 was not booked at Riverside)*.
-- [ ] **Thu 10 Dec (`00:01` / `07:00`):** `Day 6` — **Riverside Oaks** *(only if not booked on Days 2 or 5)*.
-- [ ] **Fri 11 Dec (`05:00 AM`):** `Day 2` — **Twin Creeks** *(16-day early drop check, if Day 2 still open)*.
-- [ ] **Sun 13 Dec (`05:00` / `07:00`):** `Day 2` *(Backup Wave if Riverside missed)* — Check **Twin Creeks** (`05:00 AM`), **Kooindah Waters** (PM), **Wakehurst** (PM), **Lynwood** (PM), **Macquarie Links** (PM) + phone-confirm Riverside Oaks (`(02) 4560 3200`). *(Note: Stonecutters Ridge Sun online tested `Not Available` on 01 Dec → moved to Day 5 Wed!)*
+- [x] **Sun 06 Dec (`08:11 AEDT` — PAID ✅):** **`Day 2` [STRIKE #1 — LOCKED]** — **Riverside Oaks (Gangurru)** **`08:00 AM`**, 4 players, **`$520.00` PAID** (Ref `ch_3UjQEWD678TSAn6Q0XgBWH9X`, Gmail `1a2480bf52792f0c`) → **Riverside Oaks eliminated from Days 5 & 6; all Day 2 backup dates below skipped**.
+- [x] ~~**Wed 09 Dec (`00:01` / `07:00`):** `Day 5` — Riverside Oaks~~ *(Skipped — locked on Day 2)*.
+- [x] ~~**Thu 10 Dec (`00:01` / `07:00`):** `Day 6` — Riverside Oaks~~ *(Skipped — locked on Day 2)*.
+- [x] ~~**Fri 11 Dec (`05:00 AM`):** `Day 2` — Twin Creeks~~ *(Skipped — Day 2 locked)*.
+- [x] ~~**Sun 13 Dec (`05:00` / `07:00`):** `Day 2` Backup Wave~~ *(Skipped — Day 2 locked)*.
 - [ ] **Mon 14 Dec (`05:00 AM`):** `Day 5` — **Twin Creeks** *(16-day early drop check, backup for Day 5)*.
 - [ ] **Tue 15 Dec (`05:00 AM`):** `Day 6` — **Twin Creeks** *(16-day early drop check)*.
 - [ ] **Wed 16 Dec (`05:00` / `07:00` / `09:00`):** **`Day 5` [STRIKE #2 — Swapped 01 Dec]** — Book **Stonecutters Ridge GC** (`07:00–08:30 AM`, **Wed ALL-DAY SOCIAL PLAY**, 30 min from North Ryde) + 2 carts → **Eliminate Stonecutters from Day 6**. *(Backup: Twin Creeks `05:00 AM`.)*

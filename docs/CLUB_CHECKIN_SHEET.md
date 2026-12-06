@@ -16,24 +16,24 @@
 
 ---
 
-## 2. Confirmed & Paid Bookings (Ready for Check-In)
+## 2. Confirmed & Paid Bookings (5 of 7 — Ready for Check-In)
 
 | Day / Date | Club | Tee Time | Players / Carts | Booking / Payment Reference | Status |
 | :--- | :--- | :---: | :---: | :--- | :--- |
+| **Day 1**<br>Sat 26 Dec 2026 | **Long Reef Golf Club**<br>*(Anzac Ave, Collaroy NSW 2097)* | **`13:44` (1:44 PM)** | 4 Pax + Carts | **Booking Ref:** `ch_3UgW2BHtuHAdZzrE1qMoh5YF`<br>**Total Paid:** `$580.00 AUD` (`28 Nov 2026`; [Confirmation](../invoices/Long_Reef_Confirmation_ch_3UgW2BHtuHAdZzrE1qMoh5YF.md)) | 🟢 **PAID & CONFIRMED** |
+| **Day 2**<br>Sun 27 Dec 2026 | **Riverside Oaks (Gangurru)**<br>*(O'Briens Rd, Cattai NSW 2756)* | **`08:00 AM`** | 4 Pax (Gangurru) | **Booking Ref:** `ch_3UjQEWD678TSAn6Q0XgBWH9X`<br>**Total Paid:** `$520.00 AUD` (`06 Dec 2026`; [Confirmation](../invoices/Riverside_Oaks_Confirmation_ch_3UjQEWD678TSAn6Q0XgBWH9X.md)) | 🟢 **PAID & CONFIRMED** |
 | **Day 3**<br>Mon 28 Dec 2026 | **Magenta Shores Golf & CC**<br>*(1 Magenta Dr, Magenta NSW 2261)* | **`07:30 AM`** | 4 Pax + 2 Carts | **Invoice:** `WPAHYQBR-0001`<br>**Receipt:** `2637-6526` (`$920.00 AUD` paid 30 Sep 2026, confirmed by Alicia Crouch) | 🟢 **PAID & CONFIRMED** |
-| **Day 4**<br>Tue 29 Dec 2026 | **New South Wales Golf Club**<br>*(Henry Head, La Perouse NSW 2036)* | **`11:09 AM`** | 4 Pax (Main Course) | **Booking Ref:** `NSW-53ZR560E`<br>**Total Paid:** `$4,110.38 AUD` (Confirmation image: [`confirmations/NSW_Golf_Confirmation_NSW-53ZR560E.jpg`](confirmations/NSW_Golf_Confirmation_NSW-53ZR560E.jpg)) | 🟢 **PAID & CONFIRMED** |
+| **Day 4**<br>Tue 29 Dec 2026 | **New South Wales Golf Club**<br>*(Henry Head, La Perouse NSW 2036)* | **`11:09 AM`** | 4 Pax (Main Course) | **Booking Ref:** `NSW-53ZR560E`<br>**Total Paid:** `$4,110.38 AUD` (Confirmation image: [`invoices/NSW_Golf_Confirmation_NSW-53ZR560E.jpg`](../invoices/NSW_Golf_Confirmation_NSW-53ZR560E.jpg)) | 🟢 **PAID & CONFIRMED** |
+| **Day 7**<br>Fri 01 Jan 2027 | **Mona Vale Golf Club**<br>*(3 Golf Ave, Mona Vale NSW 2103)* | **`07:01 AM`** | 4 Pax *(+2 GPS carts req)* | **Booking Ref:** `158262-P-PNUENLXZ`<br>**Green Fees Paid:** `$380.00 AUD` (`28 Nov 2026`; call `(02) 9999 4266` for 2 GPS carts `$120`) | 🟢 **PAID (Carts Call Req)** |
 
 ---
 
-## 3. Remaining Tour Rounds & Pro Shop Contacts
+## 3. Remaining Tour Rounds & Pro Shop Contacts (2 of 7)
 
 | Day / Date | Club | Target Tee Time | Pro Shop Phone / Email | Status / Booking Note |
 | :--- | :--- | :---: | :--- | :--- |
-| **Day 1** (Sat 26 Dec) | **Long Reef Golf Club** | `14:00–14:15` | `(02) 9982 2943` \| `golfshop@lrgc.com.au` | 🟡 Inquiry Sent (`1a1e1b8fead0bc13`) — Books 28 Nov @ 07:00 |
-| **Day 2** (Sun 27 Dec) | **Stonecutters Ridge GC** | `Afternoon` | `(02) 9627 1816` \| `reception@srgc.net.au` | 🟡 Inquiry Sent (`1a1e1b91ef265c5d`) — Leftovers 21 Dec @ 09:30 |
-| **Day 5** (Wed 30 Dec) | **Riverside Oaks (Gangurru)** | `07:00–08:00` | `(02) 4560 3200` \| `proshop@riversideoaks.com.au` | 🟠 Opens 09 Dec @ 07:00 AEDT |
-| **Day 6** (Thu 31 Dec) | **The Coast Golf Club** | `07:00–08:00` | `(02) 9311 7422` *(Non-AMEX)* | 🟠 Opens 24 Dec @ 07:00 *(2nd Opt: St. Michael's `(02) 9326 8000`)* |
-| **Day 7** (Fri 01 Jan) | **Twin Creeks Golf & CC** | `08:30–09:00` | `(02) 9670 8888` | 🟠 Opens 18 Dec @ 05:00 AEDT |
+| **Day 5** (Wed 30 Dec) | **Stonecutters Ridge GC** | `07:00–08:30` | `(02) 9627 1816` \| `proshop@srgc.net.au` | 🟠 Opens **Wed 16 Dec @ 07:00 AEDT** (Wed All-Day Social; Backup: Twin Creeks `(02) 9670 8888`) |
+| **Day 6** (Thu 31 Dec) | **The Coast Golf Club** | `07:00–08:00` | `(02) 9311 7422` *(Non-AMEX)* | 🟠 Opens **Thu 24 Dec @ 07:00 AEDT** *(Backups: St. Michael's `23 Dec @ 16:00` / Eastlake `(02) 9663 1374`)* |
 
 ---
 

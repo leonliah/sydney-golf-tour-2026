@@ -1,6 +1,6 @@
 # ⛳ Sydney Golf & Tour 2026–2027: 1-Page Overview & Master Schedule
 
-> **Printable Single-Page Reference** (Last Synced: `2026-12-01` | Press `Cmd+P` / `Ctrl+P` to print or Save as PDF)  
+> **Printable Single-Page Reference** (Last Synced: `2026-12-06` | Press `Cmd+P` / `Ctrl+P` to print or Save as PDF)  
 > **Dates:** Sat 26 Dec 2026 – Sat 02 Jan 2027 (7N / 8D) | **Base:** 27A Michael St, North Ryde NSW 2113 (`₩9.44M` Confirmed, Check-in `15:00+`)  
 > **Flights:** OZ601 (`25 Dec 20:00 ICN -> 26 Dec 08:20 SYD T1`) | OZ602 (`02 Jan 10:20 SYD T1 -> 19:00 ICN`)  
 > **Vehicle:** Strict **8-seat `2-3-3` bench** Kia Carnival (`1.78m` height) + e-Tag | **Rule:** Quality Clubs (`~$120–$350/pp`, no budget fillers, no `$500+` traps)
@@ -23,8 +23,7 @@
 | Day / Date | Course (Role) | Tee Time | Est. / 4-Ball | Status | Booking Window, Channel & Evening Plan |
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | **Day 1** Sat 26 Dec *(PH)* | **Long Reef GC** *(Ocean Links)* | **`13:44`** | **`$580.00`** | 🟢 **PAID** | Ref `ch_3UgW2BHtuHAdZzrE1qMoh5YF` (`28 Nov`, arrive `13:24`, `(02) 9982 2943`). **Dinner (`~20:00`):** **Baulkham Hills Sports Club** (*Mike's Grill*, kitchen `21:00`) / Backup: **The Governor Hotel** (`21:30`). |
-| **Day 2 (1st)** Sun 27 Dec | **Riverside Oaks (Gangurru)** *(Swapped `01 Dec`)* | `12:00–12:30` | `$420–$520` | 🟠 Opens `06 Dec` | **Sun 06 Dec (`00:01`/`07:00`)** 21d [Direct Timesheet](https://www.riversideoaks.com.au/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-27&feeGroupId=2588523) + 2 carts (`(02) 4560 3200`). *(Stonecutters Sun online tested `Not Available` → moved to Day 5 Wed!)* |
-| **Day 2 (Backup)** Sun 27 Dec | **Twin Creeks** / **St. Michael's GC** *(Top 50 Links)* | `12:00+` PM | `$440–$1,100` | 🟠 `13` / `19 Dec` | Twin Creeks `Sun 13 Dec @ 05:00`; St. Michael's **Sat 19 Dec @ 16:00 AEDT** sharp (8d MiClub / `(02) 9326 8000`). |
+| **Day 2** Sun 27 Dec | **Riverside Oaks (Gangurru)** *(Hawkesbury Parkland)* | **`08:00 AM`** | **`$520.00`** | 🟢 **PAID** | Ref `ch_3UjQEWD678TSAn6Q0XgBWH9X` (`06 Dec`, 1st Tee Comp/Social, `(02) 4560 3200`). Depart North Ryde `~06:45 AM`, arrive `~07:30 AM`. |
 | **Day 3** Mon 28 Dec *(PH)* | **Magenta Shores G&CC** *(Links)* | **`07:30 AM`** | **`$920.00`** | 🟢 **PAID** | Inv `WPAHYQBR-0001` \| Rcpt `2637-6526`. Depart North Ryde **`05:15 AM`** (Wyong M1 `06:00`). **Dinner (`18:30`):** **Eastwood** (K-BBQ/Chinese/Vietnamese) or Airbnb BBQ. |
 | **Day 4** Tue 29 Dec | **New South Wales GC** *(World #33)* | **`11:09 AM`** | **`$4,110.38`** | 🟢 **PAID** | Ref `NSW-53ZR560E` (verify 2 motorized carts in writing). **Dinner (`17:15`):** **Bondi Icebergs Club** (*The Bergs Bistro* balcony, sunset view, kitchen `20:30`). |
 | **Day 5 (1st)** Wed 30 Dec | **Stonecutters Ridge GC** *(Norman · Wed All-Day Social)* | `07:00–08:30` | `$420–$540` | 🟠 Opens `16 Dec` | **Wed 16 Dec @ `07:00`** (14d [Online Booking](https://www.stonecuttersgc.com.au/play/book-a-tee-time/) / `(02) 9627 1816`; 30 min from North Ryde). **PM (`15:30`):** **North Ryde Metro** → CBD/Opera House Tour → **`17:30` Dinner:** **Pier Dining** (Pier One, Club Marriott `-20%` + Bonvoy `#376655358`, `0%` PH surcharge, `$476–$580` net). |
@@ -36,6 +35,6 @@
 ---
 
 ## 3. Budget Summary & Active Automation
-- **Paid (`🟢` 4/7):** **`$5,990.38 AUD`** (Long Reef `$580` + Magenta Shores `$920` + NSW GC `$4,110.38` + Mona Vale `$380` green) | **Remaining 3 Rounds + Day 7 Carts:** `~$1,720.00 AUD` base | **Total Base:** **`$7,710.38 AUD`** (`$1,927.60/pp`, `~₩6.94M`, `-$2,050` saved vs baseline; Intl worst-case `$8,090.38 AUD`).
+- **Paid (`🟢` 5/7):** **`$6,510.38 AUD`** (Long Reef `$580` + Riverside Oaks `$520` + Magenta Shores `$920` + NSW GC `$4,110.38` + Mona Vale `$380` green) | **Remaining 2 Rounds + Day 7 Carts:** `~$1,200.00 AUD` base | **Total Base:** **`$7,710.38 AUD`** (`$1,927.60/pp`, `~₩6.94M`, `-$2,050` saved vs baseline; Intl worst-case `$8,090.38 AUD`).
 - **Hermes Automation (`server01`):** `22` one-shot email reminders + `sydney-golf-reply-watcher` (`cbdfee868d77`) active.
 - **Check-In Handout:** [`CLUB_CHECKIN_SHEET.html`](CLUB_CHECKIN_SHEET.html) | **Dining Playbook:** [`marriott_dining_playbook.md`](marriott_dining_playbook.md)

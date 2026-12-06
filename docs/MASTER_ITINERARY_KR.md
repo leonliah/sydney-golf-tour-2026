@@ -1,6 +1,6 @@
 # 시드니 골프 & 투어 2026–2027 마스터 일정표 (한국어 SSOT)
 
-> **최종 동기화:** `2026-12-01`  
+> **최종 동기화:** `2026-12-06`  
 > **여행 기간:** 2026년 12월 26일(토) – 2027년 1월 2일(토) (7박 8일 / 7라운드)  
 > **숙소 베이스캠프:** 27A Michael Street, North Ryde NSW 2113 (독채 에어비앤비 확정, `9,440,000 KRW` / `~$10,500 AUD` | **체크인 `15:00+`**)  
 > **항공편 (아시아나):** 입국 `OZ601` (`12/25 20:00 ICN → 12/26 08:20 SYD T1`, 좌석 `21G, 21J, 21A, 21D`) / 출국 `OZ602` (`1/2 10:20 SYD T1 → 19:00 ICN`, 좌석 `17D, 17J, 19J, 17G`)  
@@ -25,7 +25,7 @@
 | 일정 | 코스 (1순위 / 백업) | 티타임 | 1인 / 4인 예상 | 상태 | 예약 창구 & 핵심 메모 |
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | **Day 1**<br>12/26(토) *(박싱데이)* | **Long Reef GC** *(오션 링크스)* | **`13:44` (1:44 PM)** | `$145` / **`$580.00`** | 🟢 **결제 완료** | 예약번호 `ch_3UgW2BHtuHAdZzrE1qMoh5YF` (`11/28 07:46 AEDT` 완납, Gmail `1a21ec26fcb38a57`; 티오프 20분 전 `13:24`까지 프로샵 등록 `(02) 9982 2943`). |
-| **Day 2**<br>12/27(일) | **1순위: Riverside Oaks (Gangurru)** *(12/01 스왑)*<br>*백업:* **Twin Creeks** / **St. Michael's GC** (`12:00+`) | `12:00–12:30` | `$105–$130` / `$420–$520` | 🟠 **12/06 오픈** | **12/06(일) `00:01` / `07:00 AEDT`** (21일 창) [직통 퍼블릭 시트](https://www.riversideoaks.com.au/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-27&feeGroupId=2588523) 오픈 + 카트 2대 확보 (`(02) 4560 3200`). *(Stonecutters 일요일 온라인 `Not Available` 확인 → Day 5 수요일로 스왑!)* 백업 St. Michael's는 **12/19(토) `16:00 AEDT`** 오픈. |
+| **Day 2**<br>12/27(일) | **Riverside Oaks (Gangurru)** *(혹스베리 리버)* | **`08:00 AM`** | `$130` / **`$520.00`** | 🟢 **결제 완료** | 예약번호 `ch_3UjQEWD678TSAn6Q0XgBWH9X` (`12/06 08:11 AEDT` 완납, Gmail `1a2480bf52792f0c`; 프로샵 `(02) 4560 3200`; North Ryde `~06:45 AM` 출발, `~07:30 AM` 도착). |
 | **Day 3**<br>12/28(월) *(대체공휴일)* | **Magenta Shores G&CC** *(센트럴코스트 링크스)* | **`07:30 AM`** | `$230` / **`$920.00`** | 🟢 **결제 완료** | 인보이스 `WPAHYQBR-0001` / 영수증 `2637-6526` 완납 확정. North Ryde **`05:15 AM` 출발** (Wyong M1 휴게소 `06:00` 경유). |
 | **Day 4**<br>12/29(화) | **New South Wales Golf Club** *(세계 33위)* | **`11:09 AM`** | `$1,027.60` / **`$4,110.38`** | 🟢 **결제 완료** | 예약번호 `NSW-53ZR560E` 완납 확정 (전동카트 2대 조건 서면 재확인). |
 | **Day 5**<br>12/30(수) | **1순위: Stonecutters Ridge GC** *(그렉 노먼 · 수요일 종일 소셜)*<br>*백업:* **Twin Creeks G&CC** (`05:00 AM`) | `07:00–08:30` | `$105–$135` / `$420–$540` | 🟠 **12/16 오픈** | **12/16(수) `07:00 AEDT`** (14일 창) [온라인 예약](https://www.stonecuttersgc.com.au/play/book-a-tee-time/) (`(02) 9627 1816`). **수요일 = 종일 소셜 플레이** + North Ryde 30분 거리로 오후 CBD·Pier Dining 동선 여유. *(주의: Kooindah Waters는 수요일 오전 Ladies Comp로 불가!)* |
@@ -37,7 +37,7 @@
 ## 3. 일자별 확정 식사 & 투어 동선
 
 - **Day 1 (12/26 토):** `08:20` SYD T1 픽업 → `09:30–10:15` Kia Carnival 수령 → Collaroy/Dee Why 해변 브런치 → `13:44` **Long Reef GC** (완납 `ch_3UgW2BHtuHAdZzrE1qMoh5YF`) → `19:20` North Ryde 체크인·샤워 → **`~20:00` 저녁:** **Baulkham Hills Sports Club** (*Mike's Grill*, 김원규 회원 동반 4인 사인인, 주방 마감 `21:00`, `(02) 9639 2100` 사전예약) *(백업: **The Governor Hotel**, 주방 `21:30`)*
-- **Day 2 (12/27 일):** 오전 휴식 → `12:00` **Riverside Oaks (Gangurru)** → 귀가 후 저녁/BBQ
+- **Day 2 (12/27 일):** `~06:45` North Ryde 출발 → `08:00` **Riverside Oaks (Gangurru)** (완납 `ch_3UjQEWD678TSAn6Q0XgBWH9X`, `$520.00`) → `~13:00` 점심·오후 휴식 → 귀가 후 저녁/BBQ
 - **Day 3 (12/28 월):** `05:15` 출발 → `07:30` **Magenta Shores** → `12:30` 점심 → `15:15` North Ryde 복귀 휴식 → **`18:30` 저녁:** **Eastwood** (~10분, 한식 BBQ / 중식 / 베트남식) 또는 에어비앤비 BBQ
 - **Day 4 (12/29 화):** `09:15` 출발 → `11:09` **New South Wales GC** → 클럽하우스 샤워 → 본다이 해변 이동 (Pacific Bondi 주차) → **`17:15–19:15` 저녁:** **Bondi Icebergs Club** (*The Bergs Bistro* 아래층 발코니, 선셋 뷰, 신분증 사인인, 주방 `20:30`)
 - **Day 5 (12/30 수):** `07:00` **Stonecutters Ridge GC** (수요일 종일 소셜, North Ryde 30분) → `13:15` 귀가·휴식 → **`15:30` North Ryde Metro 탑승** → Barangaroo / Circular Quay **시드니 CBD & 오페라하우스 투어** (주차 스트레스 0) → **`17:30–19:30` 저녁:** **Pier Dining** *(Pier One Sydney Harbour)* → Metro 복귀 `~20:15`
@@ -48,6 +48,6 @@
 ---
 
 ## 4. 총 골프 예산 요약
-- **결제 완료 (4/7):** `$5,990.38 AUD` (Long Reef `$580.00` + Magenta Shores `$920.00` + NSW GC `$4,110.38` + Mona Vale 그린피 `$380.00`)
-- **잔여 3라운드 (Days 2, 5, 6) + Day 7 카트(`$120`):** `~$1,720.00 AUD` (The Coast 국제요금 최악 버퍼 적용 시 `+$380.00`)
+- **결제 완료 (5/7):** `$6,510.38 AUD` (Long Reef `$580.00` + Riverside Oaks `$520.00` + Magenta Shores `$920.00` + NSW GC `$4,110.38` + Mona Vale 그린피 `$380.00`)
+- **잔여 2라운드 (Days 5, 6) + Day 7 카트(`$120`):** `~$1,200.00 AUD` (The Coast 국제요금 최악 버퍼 적용 시 `+$380.00`)
 - **7라운드 총 예산:** **`$7,710.38 AUD`** (1인 `$1,927.60 AUD` / `~₩1,734,840`, 초기안 대비 `-$2,050 AUD` 절감)
