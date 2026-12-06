@@ -24,7 +24,7 @@
 | Day / Date | Course & Location | Architect / Pedigree | Tee Time | Price / Player | 4-Ball Total | Status | Booking Window & Notes |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :--- |
 | **Day 1** Sat 26 Dec *(PH)* | **Long Reef GC** *(Collaroy Links)* | Eric Apperly & Dan Soutar (Top 80 Aus) | **`13:44` (1:44 PM)** | **`$145.00`** | **`$580.00`** | **100% PAID** | Ref `ch_3UgW2BHtuHAdZzrE1qMoh5YF` (Paid 28 Nov @ 07:46 AEDT; arrive 20 mins early by `13:24`; `(02) 9982 2943`). |
-| **Day 2** Sun 27 Dec | **Riverside Oaks (Gangurru)** *(Hawkesbury River)* | Former NSW Open Host | **`08:00 AM`** | **`$130.00`** | **`$520.00`** | **100% PAID** | Ref `ch_3UjQEWD678TSAn6Q0XgBWH9X` (Paid `06 Dec @ 08:11 AEDT`, 1st Tee Comp Or Social Play; Pro Shop `(02) 4560 3200`; depart North Ryde `~06:45 AM`, arrive `~07:30 AM`). |
+| **Day 2** Sun 27 Dec | **Riverside Oaks (Gangurru)** *(Hawkesbury River)* | Former NSW Open Host | **`08:00 AM`** | **`$130.00`** *(carts to add)* | **`$520.00 PAID`** *(carts to add)* | **PAID (Add Carts)** | Ref `ch_3UjQEWD678TSAn6Q0XgBWH9X` (Paid `06 Dec @ 08:11 AEDT`, 1st Tee Comp Or Social Play); **add/confirm 2 motorized carts** via Pro Shop `(02) 4560 3200`; depart North Ryde `~06:45 AM`, arrive `~07:30 AM`. |
 | **Day 3** Mon 28 Dec *(PH)* | **Magenta Shores G&CC** *(Central Coast)* | Ross Watson (Top 35 Links, Slope 140) | **`07:30 AM`** | **`$230.00`** | **`$920.00`** | **100% PAID** | Invoice `WPAHYQBR-0001` / Receipt `2637-6526` confirmed by Alicia Crouch. |
 | **Day 4** Tue 29 Dec | **New South Wales GC** *(La Perouse)* | Dr. Alister MacKenzie (World #33 / Aus #5) | **`11:09 AM`** | **`$1,027.60`** | **`$4,110.38`** | **100% PAID** | Ref `NSW-53ZR560E` (verify 2 motorized carts in writing on receipt). |
 | **Day 5 (1st)** Wed 30 Dec | **Stonecutters Ridge GC** *(Western Sydney — Swapped `01 Dec`)* | Greg Norman & Bob Harrison (Slope 138, **Wed All-Day Social**) | `07:00-08:30` | `$105-$135` | `$420-$540` | Opens `16 Dec` | **Wed 16 Dec @ `07:00 AEDT`** (14-day [Online Booking](https://www.stonecuttersgc.com.au/play/book-a-tee-time/) / `(02) 9627 1816`). **Wed = all-day social play** + 30 min from North Ryde before `15:30` Metro → Pier Dining. |
@@ -39,11 +39,10 @@
 
 | Category | Total (AUD) | Approx. KRW (@900) | Per Golfer (AUD) |
 | :--- | :---: | :---: | :---: |
-| Confirmed & Paid (Long Reef + Riverside Oaks + Magenta Shores + NSW GC + Mona Vale green) | `$6,510.38` | ~5,859,000 KRW | `$1,627.60` |
-| Remaining 2 Rounds (Days 5, 6) + Day 7 Carts (`$120`) | `$1,200.00` | ~1,080,000 KRW | `$300.00` |
-| **Total 7-Round Base Green Fee Budget** | **`$7,710.38`** | **`~6,939,000 KRW`** | **`$1,927.60`** |
-| Worst-Case Intl Visitor Buffer (The Coast @ `$230/pp`: `+$380`) | `$8,090.38` | ~7,281,000 KRW | `$2,022.60` |
-| Net Direct Savings vs Initial Baseline (`$9,760.38`) | `-$2,050.00` | ~-1,845,000 KRW | `-$512.50` |
+| Confirmed & Paid (Long Reef + Riverside Oaks green + Magenta Shores + NSW GC + Mona Vale green) | `$6,510.38` | ~5,859,000 KRW | `$1,627.60` |
+| Remaining 2 Rounds (Days 5, 6) + Day 2 & Day 7 Carts *(incl. Intl Rate Buffer)* | `$1,200–$1,500` | ~1,080,000–1,350,000 KRW | `$300–$375` |
+| **Total 7-Round Green Fee & Cart Budget** | **`$7,710–$8,010`** | **`~6,939,000–7,209,000 KRW`** | **`$1,928–$2,003`** |
+| Net Direct Savings vs Initial Baseline (`$9,760.38`) | `-$1,750 to -$2,050` | ~-1,575,000 to -1,845,000 KRW | `-$438 to -$513` |
 
 ---
 

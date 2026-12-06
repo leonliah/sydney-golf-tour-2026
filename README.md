@@ -33,7 +33,7 @@
 | Day / Date | Course & Location | Architect / Pedigree | Tee Time | Price / Player | 4-Ball Total | Status | Next Action |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :--- |
 | **Day 1**<br>Sat 26 Dec | **Long Reef Golf Club**<br>*(Collaroy Seaside Headland Links)* | **Eric Apperly & Dan Soutar**<br>(Top 80 Aus, Slope 128, Ocean Links) | **`13:44` (1:44 PM)**<br>*(1st Tee Social)* | **$145.00**<br>(inc GST) | **$580.00** | 🟢 **100% PAID & VERIFIED** | Ref: `ch_3UgW2BHtuHAdZzrE1qMoh5YF` (Paid `$580.00` on `28 Nov 2026 @ 07:46 AEDT`, Gmail `1a21ec26fcb38a57`; arrive 20 mins early by `13:24` to register at Golf Shop `(02) 9982 2943`). |
-| **Day 2**<br>Sun 27 Dec | **Riverside Oaks (Gangurru)**<br>*(Hawkesbury River)* | Resort Parkland<br>(Former NSW Open Host) | **`08:00 AM`**<br>*(1st Tee Comp Or Social)* | **$130.00**<br>(inc GST) | **$520.00** | 🟢 **100% PAID & VERIFIED** | Ref: `ch_3UjQEWD678TSAn6Q0XgBWH9X` (Paid `$520.00` on `06 Dec 2026 @ 08:11 AEDT`, Gmail `1a2480bf52792f0c`; Pro Shop `(02) 4560 3200`; depart North Ryde `~06:45 AM`, arrive `~07:30 AM`). |
+| **Day 2**<br>Sun 27 Dec | **Riverside Oaks (Gangurru)**<br>*(Hawkesbury River)* | Resort Parkland<br>(Former NSW Open Host) | **`08:00 AM`**<br>*(1st Tee Comp Or Social)* | **$130.00**<br>*(carts to add)* | **$520.00 PAID**<br>*(carts to add)* | 🟢 **PAID (Carts Call Req)** | Ref: `ch_3UjQEWD678TSAn6Q0XgBWH9X` (Paid `$520.00` on `06 Dec 2026 @ 08:11 AEDT`, Gmail `1a2480bf52792f0c`). **ACTION:** Call `(02) 4560 3200` / `proshop@riversideoaks.com.au` to add **2 motorized carts**; depart North Ryde `~06:45 AM`. |
 | **Day 3**<br>Mon 28 Dec | **Magenta Shores Golf & CC**<br>*(Central Coast Links)* | Ross Watson<br>(Top 35 Links, Slope 140) | `07:30 AM` | **$230.00**<br>($200 green + $30 cart) | **$920.00** | 🟢 **100% PAID & VERIFIED** | Invoice: `WPAHYQBR-0001` \| Receipt: `2637-6526` (Paid $920 AUD on 30 Sep 2026 / Confirmed by Alicia Crouch). |
 | **Day 4**<br>Tue 29 Dec | **New South Wales Golf Club**<br>*(World Top 100 Links)* | **Dr. Alister MacKenzie**<br>(World #33 / Aus #5) | `11:09 AM` | **$1,027.60** | **$4,110.38** | 🟢 **100% PAID & VERIFIED** | Ref: `NSW-53ZR560E` (Motorized cart round / Paid in full — verify receipt cart terms). |
 | **Day 5 (1st Choice)**<br>Wed 30 Dec | **Stonecutters Ridge GC**<br>*(Western Sydney — Swapped 01 Dec)* | **Greg Norman & Bob Harrison**<br>(Slope 138, Wed = All-Day Social) | `07:00–08:30` | **$105–$135**<br>(incl. cart) | **$420–$540** | 🟠 **Unbooked (Opens Wed 16 Dec)** | **Wed = ALL-DAY SOCIAL PLAY** (zero comp block; 30 min from North Ryde before `15:30` Metro → Pier Dining). Book online **Wed 16 Dec** (14d window; [Book a Tee Time](https://www.stonecuttersgc.com.au/play/book-a-tee-time/) / `(02) 9627 1816`). |
@@ -50,14 +50,13 @@
 | Category | Total Amount (AUD) | Approximate Total (KRW @ 900) | Per Golfer (AUD) | Per Golfer (KRW) |
 | :--- | :---: | :---: | :---: | :---: |
 | **Confirmed & Paid (Long Reef Golf Club — Day 1)** | **$580.00** | ~522,000 KRW | $145.00 | ~130,500 KRW |
-| **Confirmed & Paid (Riverside Oaks Gangurru — Day 2)** | **$520.00** | ~468,000 KRW | $130.00 | ~117,000 KRW |
+| **Confirmed & Paid (Riverside Oaks Gangurru — Day 2 Green Fees)** | **$520.00** | ~468,000 KRW | $130.00 | ~117,000 KRW |
 | **Confirmed & Paid (Magenta Shores — Day 3)** | **$920.00** | ~828,000 KRW | $230.00 | ~207,000 KRW |
 | **Confirmed & Paid (NSW Golf Club — Day 4)** | **$4,110.38** | ~3,699,000 KRW | $1,027.60 | ~925,000 KRW |
 | **Confirmed & Paid (Mona Vale GC — Day 7 Green Fees)** | **$380.00** | ~342,000 KRW | $95.00 | ~85,500 KRW |
-| **Remaining 2 Rounds (Days 5, 6) + Day 7 Carts ($120)** | **$1,200.00** | ~1,080,000 KRW | $300.00 | ~270,000 KRW |
-| **Total 7-Round Green Fee Budget ($6,510.38 Paid + $1,200.00 Remaining)** | **`$7,710.38 AUD`** | **`~6,939,000 KRW`** | **`$1,927.60 AUD`** | **`~1,734,840 KRW`** |
-| **Worst-Case Intl Visitor Buffer (The Coast @ $230/pp: +$380.00 AUD)** | **`$8,090.38 AUD`** | **`~7,281,000 KRW`** | **`$2,022.60 AUD`** | **`~1,820,340 KRW`** |
-| **Net Direct Savings vs Initial Baseline ($9,760.38)** | **`-$2,050.00 AUD`** | **`~-1,845,000 KRW`** | **`-$512.50 AUD`** | **`~-461,250 KRW`** |
+| **Remaining 2 Rounds (Days 5, 6) + Day 2 & Day 7 Carts *(incl. Intl Buffer)*** | **$1,200–$1,500** | ~1,080,000–1,350,000 KRW | $300–$375 | ~270,000–337,500 KRW |
+| **Total 7-Round Green Fee & Cart Budget ($6,510.38 Paid + $1,200–$1,500 Remaining)** | **`$7,710–$8,010 AUD`** | **`~6,939,000–7,209,000 KRW`** | **`$1,928–$2,003 AUD`** | **`~1,735,000–1,802,000 KRW`** |
+| **Net Direct Savings vs Initial Baseline ($9,760.38)** | **`-$1,750 to -$2,050 AUD`** | **`~-1,575,000 to -1,845,000 KRW`** | **`-$438 to -$513 AUD`** | **`~-394,000 to -461,000 KRW`** |
 
 ---
 

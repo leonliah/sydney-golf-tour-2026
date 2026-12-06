@@ -23,7 +23,7 @@
 | Day / Date | Course (Role) | Tee Time | Est. / 4-Ball | Status | Booking Window, Channel & Evening Plan |
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | **Day 1** Sat 26 Dec *(PH)* | **Long Reef GC** *(Ocean Links)* | **`13:44`** | **`$580.00`** | 🟢 **PAID** | Ref `ch_3UgW2BHtuHAdZzrE1qMoh5YF` (`28 Nov`, arrive `13:24`, `(02) 9982 2943`). **Dinner (`~20:00`):** **Baulkham Hills Sports Club** (*Mike's Grill*, kitchen `21:00`) / Backup: **The Governor Hotel** (`21:30`). |
-| **Day 2** Sun 27 Dec | **Riverside Oaks (Gangurru)** *(Hawkesbury Parkland)* | **`08:00 AM`** | **`$520.00`** | 🟢 **PAID** | Ref `ch_3UjQEWD678TSAn6Q0XgBWH9X` (`06 Dec`, 1st Tee Comp/Social, `(02) 4560 3200`). Depart North Ryde `~06:45 AM`, arrive `~07:30 AM`. |
+| **Day 2** Sun 27 Dec | **Riverside Oaks (Gangurru)** *(Hawkesbury Parkland)* | **`08:00 AM`** | **`$520.00` PAID** *(carts to add)* | 🟢 **PAID (Carts Req)** | Ref `ch_3UjQEWD678TSAn6Q0XgBWH9X` (`06 Dec`, 1st Tee Comp/Social). **Add 2 carts** via `(02) 4560 3200`; depart North Ryde `~06:45 AM`, arrive `~07:30 AM`. |
 | **Day 3** Mon 28 Dec *(PH)* | **Magenta Shores G&CC** *(Links)* | **`07:30 AM`** | **`$920.00`** | 🟢 **PAID** | Inv `WPAHYQBR-0001` \| Rcpt `2637-6526`. Depart North Ryde **`05:15 AM`** (Wyong M1 `06:00`). **Dinner (`18:30`):** **Eastwood** (K-BBQ/Chinese/Vietnamese) or Airbnb BBQ. |
 | **Day 4** Tue 29 Dec | **New South Wales GC** *(World #33)* | **`11:09 AM`** | **`$4,110.38`** | 🟢 **PAID** | Ref `NSW-53ZR560E` (verify 2 motorized carts in writing). **Dinner (`17:15`):** **Bondi Icebergs Club** (*The Bergs Bistro* balcony, sunset view, kitchen `20:30`). |
 | **Day 5 (1st)** Wed 30 Dec | **Stonecutters Ridge GC** *(Norman · Wed All-Day Social)* | `07:00–08:30` | `$420–$540` | 🟠 Opens `16 Dec` | **Wed 16 Dec @ `07:00`** (14d [Online Booking](https://www.stonecuttersgc.com.au/play/book-a-tee-time/) / `(02) 9627 1816`; 30 min from North Ryde). **PM (`15:30`):** **North Ryde Metro** → CBD/Opera House Tour → **`17:30` Dinner:** **Pier Dining** (Pier One, Club Marriott `-20%` + Bonvoy `#376655358`, `0%` PH surcharge, `$476–$580` net). |
@@ -35,6 +35,6 @@
 ---
 
 ## 3. Budget Summary & Active Automation
-- **Paid (`🟢` 5/7):** **`$6,510.38 AUD`** (Long Reef `$580` + Riverside Oaks `$520` + Magenta Shores `$920` + NSW GC `$4,110.38` + Mona Vale `$380` green) | **Remaining 2 Rounds + Day 7 Carts:** `~$1,200.00 AUD` base | **Total Base:** **`$7,710.38 AUD`** (`$1,927.60/pp`, `~₩6.94M`, `-$2,050` saved vs baseline; Intl worst-case `$8,090.38 AUD`).
+- **Paid (`🟢` 5/7):** **`$6,510.38 AUD`** (Long Reef `$580` + Riverside Oaks `$520` green + Magenta Shores `$920` + NSW GC `$4,110.38` + Mona Vale `$380` green) | **Remaining 2 Rounds (Days 5, 6) + Day 2 & Day 7 Carts (incl. Intl Buffer):** **`$1,200–$1,500 AUD`** | **Total:** **`$7,710–$8,010 AUD`** (`$1,928–$2,003/pp`, `~₩6.94M–₩7.21M`, `-$1,750–$2,050` saved vs baseline).
 - **Hermes Automation (`server01`):** `22` one-shot email reminders + `sydney-golf-reply-watcher` (`cbdfee868d77`) active.
 - **Check-In Handout:** [`CLUB_CHECKIN_SHEET.html`](CLUB_CHECKIN_SHEET.html) | **Dining Playbook:** [`marriott_dining_playbook.md`](marriott_dining_playbook.md)
