@@ -36,7 +36,7 @@
 
 ## 3. 일자별 확정 식사 & 투어 동선
 
-- **Day 1 (12/26 토):** `08:20` SYD T1 픽업 → `09:30–10:15` Kia Carnival 수령 → Collaroy/Dee Why 해변 브런치 → `13:44` **Long Reef GC** (완납 `ch_3UgW2BHtuHAdZzrE1qMoh5YF`) → `19:20` North Ryde 체크인·샤워 → **`~20:00` 저녁:** **Baulkham Hills Sports Club** (*Mike's Grill*, 김원규 회원 동반 4인 사인인, 주방 마감 `21:00`, `(02) 9639 2100` 사전예약) *(백업: **The Governor Hotel**, 주방 `21:30`)*
+- **Day 1 (12/26 토):** `08:20` SYD T1 픽업 → `09:30–10:15` Kia Carnival 수령 → Collaroy/Dee Why 해변 브런치 → `13:44` **Long Reef GC** (완납 `ch_3UgW2BHtuHAdZzrE1qMoh5YF`) → `19:20` North Ryde 체크인·샤워 → **`~20:00` 저녁:** **Baulkham Hills Sports Club** (*Mike's Grill*, 김원규 회원 동반 4인 사인인, 주방 마감 `21:00`, `(02) 9639 2100` 사전예약) *(백업: **The Governor Hotel**, 주방 `21:30`)* — *가장 쉽게 접하는 호주인들 pub 음식*
 - **Day 2 (12/27 일):** `~06:45` North Ryde 출발 → `08:00` **Riverside Oaks (Gangurru)** (완납 `ch_3UjQEWD678TSAn6Q0XgBWH9X`, `$520.00`) → `~13:00` 점심·오후 휴식 → 귀가 후 저녁/BBQ
 - **Day 3 (12/28 월):** `05:15` 출발 → `07:30` **Magenta Shores** → `12:30` 점심 → `15:15` North Ryde 복귀 휴식 → **`18:30` 저녁:** **Eastwood** (~10분, 한식 BBQ / 중식 / 베트남식) 또는 에어비앤비 BBQ
 - **Day 4 (12/29 화):** `09:15` 출발 → `11:09` **New South Wales GC** → 클럽하우스 샤워 → 본다이 해변 이동 (Pacific Bondi 주차) → **`17:15–19:15` 저녁:** **Bondi Icebergs Club** (*The Bergs Bistro* 아래층 발코니, 선셋 뷰, 신분증 사인인, 주방 `20:30`)

@@ -22,7 +22,7 @@
 
 | Day / Date | Course (Role) | Tee Time | Est. / 4-Ball | Status | Booking Window, Channel & Evening Plan |
 | :--- | :--- | :---: | :---: | :---: | :--- |
-| **Day 1** Sat 26 Dec *(PH)* | **Long Reef GC** *(Ocean Links)* | **`13:44`** | **`$580.00`** | 🟢 **PAID** | Ref `ch_3UgW2BHtuHAdZzrE1qMoh5YF` (`28 Nov`, arrive `13:24`, `(02) 9982 2943`). **Dinner (`~20:00`):** **Baulkham Hills Sports Club** (*Mike's Grill*, kitchen `21:00`) / Backup: **The Governor Hotel** (`21:30`). |
+| **Day 1** Sat 26 Dec *(PH)* | **Long Reef GC** *(Ocean Links)* | **`13:44`** | **`$580.00`** | 🟢 **PAID** | Ref `ch_3UgW2BHtuHAdZzrE1qMoh5YF` (`28 Nov`, arrive `13:24`, `(02) 9982 2943`). **Dinner (`~20:00` — Aussie pub food):** **Baulkham Hills Sports Club** (*Mike's Grill*, kitchen `21:00`) / Backup: **The Governor Hotel** (`21:30`). |
 | **Day 2** Sun 27 Dec | **Riverside Oaks (Gangurru)** *(Hawkesbury Parkland)* | **`08:00 AM`** | **`$520.00` PAID** *(carts to add)* | 🟢 **PAID (Carts Req)** | Ref `ch_3UjQEWD678TSAn6Q0XgBWH9X` (`06 Dec`, 1st Tee Comp/Social). **Add 2 carts** via `(02) 4560 3200`; depart North Ryde `~06:45 AM`, arrive `~07:30 AM`. |
 | **Day 3** Mon 28 Dec *(PH)* | **Magenta Shores G&CC** *(Links)* | **`07:30 AM`** | **`$920.00`** | 🟢 **PAID** | Inv `WPAHYQBR-0001` \| Rcpt `2637-6526`. Depart North Ryde **`05:15 AM`** (Wyong M1 `06:00`). **Dinner (`18:30`):** **Eastwood** (K-BBQ/Chinese/Vietnamese) or Airbnb BBQ. |
 | **Day 4** Tue 29 Dec | **New South Wales GC** *(World #33)* | **`11:09 AM`** | **`$4,110.38`** | 🟢 **PAID** | Ref `NSW-53ZR560E` (verify 2 motorized carts in writing). **Dinner (`17:15`):** **Bondi Icebergs Club** (*The Bergs Bistro* balcony, sunset view, kitchen `20:30`). |
