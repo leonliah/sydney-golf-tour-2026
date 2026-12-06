@@ -3,7 +3,7 @@
 > Last Synced: 2026-12-06
 > Travel Dates: Saturday, 26 December 2026 - Saturday, 2 January 2027 (7 Nights / 8 Days, 7 Rounds)
 > Basecamp: 27A Michael Street, North Ryde NSW 2113 (Confirmed Entire House Airbnb: 9,440,000 KRW / ~$10,500 AUD | Check-in 15:00+)
-> Flights (Asiana Airlines): Inbound OZ601 (Fri 25 Dec 20:00 ICN -> Sat 26 Dec 08:20 SYD T1, Seats 21G, 21J, 21A, 21D) | Outbound OZ602 (Sat 02 Jan 10:20 SYD T1 -> 19:00 ICN, Seats 17D, 17J, 19J, 17G)
+> Flights (Korean Air, ex-Asiana): Inbound KE403 (Fri 25 Dec 20:00 ICN T2 -> Sat 26 Dec 08:20 SYD T1, Seats 21G, 21J, 21A, 21D) | Outbound KE404 (Sat 02 Jan 10:20 SYD T1 -> 19:00 ICN T2, Seats 17D, 17J, 19J, 17G)
 > Vehicle: Strict 8-Seat 2-3-3 Bench Kia Carnival (1.78m height, 3rd row folded flat for 5 pax + 4 golf bags + 4 suitcases + active e-Tag)
 
 ---
@@ -49,14 +49,14 @@
 
 ## 4. Day-by-Day Execution & Finalized Dining Plan
 
-- **Day 1 (Sat 26 Dec - Boxing Day):** `08:20` SYD T1 pickup (`OZ601`) -> `09:30-10:15` Kia Carnival pickup -> `11:15-12:45` seaside brunch at Collaroy/Dee Why -> `13:44` **Long Reef GC** (PAID `ch_3UgW2BHtuHAdZzrE1qMoh5YF`) -> `~19:20` North Ryde Airbnb check-in & shower -> **`~20:00` Dinner (classic everyday Aussie pub food):** **Baulkham Hills Sports Club** (*Mike's Grill*, Won signs in 4 guests, Sat kitchen closes `21:00`, book `(02) 9639 2100`) | *Backup:* **The Governor Hotel** (Macquarie Park, kitchen closes `21:30`).
+- **Day 1 (Sat 26 Dec - Boxing Day):** `08:20` SYD T1 pickup (`KE403`) -> `09:30-10:15` Kia Carnival pickup -> `11:15-12:45` seaside brunch at Collaroy/Dee Why -> `13:44` **Long Reef GC** (PAID `ch_3UgW2BHtuHAdZzrE1qMoh5YF`) -> `~19:20` North Ryde Airbnb check-in & shower -> **`~20:00` Dinner (classic everyday Aussie pub food):** **Baulkham Hills Sports Club** (*Mike's Grill*, Won signs in 4 guests, Sat kitchen closes `21:00`, book `(02) 9639 2100`) | *Backup:* **The Governor Hotel** (Macquarie Park, kitchen closes `21:30`).
 - **Day 2 (Sun 27 Dec — East Harbour Classics):** `~06:45 AM` depart North Ryde -> `08:00 AM` **Riverside Oaks (Gangurru)** (PAID `ch_3UjQEWD678TSAn6Q0XgBWH9X`, `$520.00` + 2 carts) -> `~13:00` lunch & afternoon rest -> `16:45` quick drive-by photo stop at **Mrs Macquarie's Point** -> **`17:00` Wilson Parking — Clocktower Car Park** (`55 Harrington St, The Rocks`, `2.0m` clearance, Book-a-Bay `~$20-$30`; backup: **Quay West** `111 Harrington St`) -> **Royal Botanic Garden -> Opera House Forecourt -> Circular Quay** golden-hour walk -> **`18:30` Dinner:** **Munich Brauhaus Sydney** *(The Rocks, 1-2 min walk to Clocktower — German beer, sausages & pork knuckle)*.
 - **Day 3 (Mon 28 Dec - Observed PH):** **`05:15 AM`** depart North Ryde (grab-and-go breakfast + `~06:00` Wyong M1 Twin Servos coffee/B&E roll) -> `07:30 AM` **Magenta Shores G&CC** -> `12:30` lunch -> **Central Coast coffee & snack stop on the drive south:** **Terrigal Beach** *(Bellyfish or Freestate Café, ocean-view specialty coffee & light snacks; M1 backup: **Brooklyn / Hawkesbury River**)* -> `~15:30` return to North Ryde -> **`18:30-20:00` Dinner:** **Eastwood** (~10 min — Koreatown Korean restaurant or Chinatown-side Chinese / Vietnamese / Thai).
 - **Day 4 (Tue 29 Dec):** `09:15` depart North Ryde -> `11:09 AM` **New South Wales Golf Club** (`NSW-53ZR560E`) -> `16:15-16:45` clubhouse shower -> drive to Bondi (park at Pacific Bondi Car Park) -> **`17:15-19:15` Dinner:** **Bondi Icebergs Club** (*The Bergs Bistro* downstairs balcony, sunset view, passport/ID visitor sign-in, kitchen `20:30`).
 - **Day 5 (Wed 30 Dec — CBD Shopping + Harbour Bridge Above & Below):** `07:00-08:30 AM` **Stonecutters Ridge GC** (Wed all-day social; 30 min from North Ryde) -> `~13:15` return to North Ryde & shower -> **`15:30` drive to North Rocks -> M2 Express Bus round-trip from Barclay Road** to QVB/Wynyard -> **QVB & George Street / Pitt St Mall** shopping stroll -> **Harbour Bridge Pedestrian Deck Walk** (`Cumberland St` stairs, South Pylon Opera House views) -> descend under the bridge via **Dawes Point / Hickson Rd** -> **`17:30-19:30` Marriott Dinner:** **Pier Dining** *(Pier One Sydney Harbour - normal Wed = full Club Marriott `-20%` + Bonvoy `#376655358`, `0%` PH surcharge, `$476-$580 AUD` net for 5 adults; email `pierdining@autographhotels.com` to confirm in writing)* -> **Barangaroo waterfront** stroll -> return bus from Wynyard/QVB to **Barclay Road (North Rocks)** -> drive back to North Ryde. *(Backup: **Sydney Common** at Sheraton Grand Hyde Park.)*
 - **Day 6 (Thu 31 Dec - NYE):** `07:00-08:00 AM` **The Coast GC** -> **depart Little Bay by `12:30 PM` sharp** to beat NYE road closures -> afternoon rest -> **NYE Dinner & Countdown at Won Gue Kim's house**.
 - **Day 7 (Fri 01 Jan - New Year's Day):** `07:01 AM` **Mona Vale GC** (PAID `158262-P-PNUENLXZ`; call for 2 carts) -> afternoon packing & farewell dinner.
-- **Day 8 (Sat 02 Jan):** `06:45 AM` checkout -> `07:30 AM` SYD T1 drop-off -> `10:20 AM` **OZ602** to ICN (`19:00` arrival).
+- **Day 8 (Sat 02 Jan):** `06:45 AM` checkout -> `07:30 AM` SYD T1 drop-off -> `10:20 AM` **KE404** to ICN T2 (`19:00` arrival).
 
 ---
 

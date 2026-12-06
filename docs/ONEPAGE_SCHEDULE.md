@@ -2,7 +2,7 @@
 
 > **Printable Single-Page Reference** (Last Synced: `2026-12-06` | Press `Cmd+P` / `Ctrl+P` to print or Save as PDF)  
 > **Dates:** Sat 26 Dec 2026 – Sat 02 Jan 2027 (7N / 8D) | **Base:** 27A Michael St, North Ryde NSW 2113 (`₩9.44M` Confirmed, Check-in `15:00+`)  
-> **Flights:** OZ601 (`25 Dec 20:00 ICN -> 26 Dec 08:20 SYD T1`) | OZ602 (`02 Jan 10:20 SYD T1 -> 19:00 ICN`)  
+> **Flights (Korean Air, ex-Asiana):** `KE403` (`25 Dec 20:00 ICN T2 -> 26 Dec 08:20 SYD T1`) | `KE404` (`02 Jan 10:20 SYD T1 -> 19:00 ICN T2`)  
 > **Vehicle:** Strict **8-seat `2-3-3` bench** Kia Carnival (`1.78m` height) + e-Tag | **Rule:** Quality Clubs (`~$120–$350/pp`, no budget fillers, no `$500+` traps)
 
 ---
