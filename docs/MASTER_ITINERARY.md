@@ -1,6 +1,6 @@
 # Sydney Golf & Tour 2026-2027 Master Itinerary & Execution Plan (SSOT)
 
-> Last Synced: 2026-12-06
+> Last Synced: 2026-12-07
 > Travel Dates: Saturday, 26 December 2026 - Saturday, 2 January 2027 (7 Nights / 8 Days, 7 Rounds)
 > Basecamp: 27A Michael Street, North Ryde NSW 2113 (Confirmed Entire House Airbnb: 9,440,000 KRW / ~$10,500 AUD | Check-in 15:00+)
 > Flights (Korean Air, ex-Asiana): Inbound KE403 (Fri 25 Dec 20:00 ICN T2 -> Sat 26 Dec 08:20 SYD T1, Seats 21G, 21J, 21A, 21D) | Outbound KE404 (Sat 02 Jan 10:20 SYD T1 -> 19:00 ICN T2, Seats 17D, 17J, 19J, 17G)
